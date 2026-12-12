@@ -11,19 +11,19 @@ Thank you for your interest in contributing. This project has two separate repos
 
 | Repository                                                              | What it contains                   | Where to contribute                            |
 | ----------------------------------------------------------------------- | ---------------------------------- | ---------------------------------------------- |
-| [italia-corpus](https://github.com/ahmeabd/italia-corpus)               | The corpus itself (Markdown files) | Issues about missing or malformed acts         |
-| [italia-corpus-script](https://github.com/ahmeabd/italia-corpus-script) | The open-source pipeline script    | Code improvements, parsing fixes, new features |
+| [italia-corpus](https://github.com/casungo/italia-corpus)               | The corpus itself (Markdown files) | Issues about missing or malformed acts         |
+| [italia-corpus-pipeline](https://github.com/casungo/italia-corpus-pipeline) | The open-source pipeline    | Code improvements, parsing fixes, new features |
 
 
 ### Reporting issues
 
-- **Malformed or missing act** → open an issue on [italia-corpus](https://github.com/ahmeabd/italia-corpus) and include the URN or `codice_redazionale` of the affected act.
-- **Parsing bug or pipeline error** → open an issue on [italia-corpus-script](https://github.com/ahmeabd/italia-corpus-script) with a short reproduction case.
+- **Malformed or missing act** → open an issue on [italia-corpus](https://github.com/casungo/italia-corpus) and include the URN or `codice_redazionale` of the affected act.
+- **Parsing bug or pipeline error** → open an issue on [italia-corpus-pipeline](https://github.com/casungo/italia-corpus-pipeline) with a short reproduction case.
 - **General question or suggestion** → reach out at [ahmeabd36@gmail.com](mailto:ahmeabd36@gmail.com).
 
 ### Pull requests
 
-Pull requests are welcome on [italia-corpus-script](https://github.com/ahmeabd/italia-corpus-script) for:
+Pull requests are welcome on [italia-corpus-pipeline](https://github.com/casungo/italia-corpus-pipeline) for:
 
 - Parsing fixes and accuracy improvements
 - Validation scripts
@@ -55,19 +55,19 @@ Grazie per il tuo interesse a contribuire. Il progetto è diviso in due reposito
 
 | Repository                                                              | Cosa contiene                        | Dove contribuire                                            |
 | ----------------------------------------------------------------------- | ------------------------------------ | ----------------------------------------------------------- |
-| [italia-corpus](https://github.com/ahmeabd/italia-corpus)               | Il corpus (file Markdown)            | Issue su atti mancanti o malformati                         |
-| [italia-corpus-script](https://github.com/ahmeabd/italia-corpus-script) | Lo script open source della pipeline | Miglioramenti al codice, fix di parsing, nuove funzionalità |
+| [italia-corpus](https://github.com/casungo/italia-corpus)               | Il corpus (file Markdown)            | Issue su atti mancanti o malformati                         |
+| [italia-corpus-pipeline](https://github.com/casungo/italia-corpus-pipeline) | La pipeline open source | Miglioramenti al codice, fix di parsing, nuove funzionalità |
 
 
 ### Segnalare problemi
 
-- **Atto malformato o mancante** → apri una issue su [italia-corpus](https://github.com/ahmeabd/italia-corpus) indicando URN o `codice_redazionale` dell'atto interessato.
-- **Bug nel parsing o errore nella pipeline** → apri una issue su [italia-corpus-script](https://github.com/ahmeabd/italia-corpus-script) con un caso di riproduzione.
+- **Atto malformato o mancante** → apri una issue su [italia-corpus](https://github.com/casungo/italia-corpus) indicando URN o `codice_redazionale` dell'atto interessato.
+- **Bug nel parsing o errore nella pipeline** → apri una issue su [italia-corpus-pipeline](https://github.com/casungo/italia-corpus-pipeline) con un caso di riproduzione.
 - **Domanda generale o suggerimento** → scrivi a [ahmeabd36@gmail.com](mailto:ahmeabd36@gmail.com) o crea una disucssion.
 
 ### Pull request
 
-Le PR sono benvenute su [italia-corpus-script](https://github.com/ahmeabd/italia-corpus-script) per:
+Le PR sono benvenute su [italia-corpus-pipeline](https://github.com/casungo/italia-corpus-pipeline) per:
 
 - Fix di parsing e miglioramenti all'accuratezza
 - Script di validazione
