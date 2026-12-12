@@ -133,13 +133,16 @@ docs = loader.load()
 
 ### Updates
 
-An `atti:` commit records a publication or a dated text version. Several
-versions can be recovered in one sync. Midnight in Rome represents a date with
-unknown time. A version date can differ from publication and entry into force.
+The pipeline can publish a separate `history` branch. Check its availability
+with `git ls-remote --heads origin history`. Its baseline covers texts documented
+on 1 January 1970 in the available Normattiva collections. An `atti:` commit
+records publication or a dated version, which may differ from entry into force.
+Noon in Rome represents a date without a known time. A sync can recover several
+intermediate versions. An original alone does not establish that it was in force.
 
-A `snapshot:` commit records the sync, including undated corrections and indexes.
-Earlier snapshots retain their original dates. Coverage depends on the versions
-available from the source.
+A `snapshot:` commit records synchronization and indexes on the default branch.
+Use snapshot tags for matching texts and indexes. Earlier commits retain their
+original dates and conventions.
 
 ```bash
 git log --format="%aI %s" -- atti/090G0294.md
@@ -306,14 +309,17 @@ docs = loader.load()
 
 ### Aggiornamenti
 
-I commit `atti:` riportano la pubblicazione o la data della versione del
-testo. Una sincronizzazione può ricostruire più versioni. Quando la fonte indica
-solo il giorno, Git usa per convenzione la mezzanotte di Roma. La data della
-versione può differire dalla pubblicazione e dall’entrata in vigore.
+La pipeline può pubblicare un ramo separato `history`. Per verificarne la
+disponibilità usa `git ls-remote --heads origin history`. La base raccoglie i
+testi documentati al 1° gennaio 1970 nelle collezioni disponibili di Normattiva.
+I commit `atti:` riportano la pubblicazione o la data della versione, che può
+differire dall'entrata in vigore. Quando la fonte indica solo il giorno, Git
+usa per convenzione le 12:00 di Roma. Una sincronizzazione può recuperare più
+versioni intermedie. Il solo originale non prova la vigenza.
 
-I commit `snapshot:` registrano la sincronizzazione, le correzioni prive di data
-e gli indici. Gli snapshot precedenti conservano la data originale. La copertura
-dipende dalle versioni disponibili alla fonte.
+Sul ramo principale i commit `snapshot:` registrano la sincronizzazione e gli
+indici. Usa i tag degli snapshot per consultare i testi insieme agli indici
+corrispondenti. I commit precedenti conservano le date e le convenzioni originali.
 
 ```bash
 git log --format="%aI %s" -- atti/090G0294.md
