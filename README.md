@@ -5,7 +5,7 @@
 Leggi gli atti in Markdown e confronta le versioni con Git.
 
 [License: MIT](https://opensource.org/licenses/MIT)
-[Data: Public Domain](https://www.normattiva.it)
+[Data: condizioni delle fonti](SOURCE_CONDITIONS.md)
 [Updates: Git history](#aggiornamenti)
 [Source: Normattiva](https://www.normattiva.it)
 

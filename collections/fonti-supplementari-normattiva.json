@@ -2,6 +2,7 @@
   "schema_version": 4,
   "name": "Fonti supplementari Normattiva",
   "urns": [
+    "urn:nir:stato:costituzione",
     "urn:nir:stato:legge:1931-06-15;889",
     "urn:nir:stato:legge:1962-12-06;1643",
     "urn:nir:stato:legge:1981-11-24;689",
