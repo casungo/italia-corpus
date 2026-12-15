@@ -6,12 +6,16 @@ data: 1962-05-16
 titolo: "Inclusione dell'abitato del comune di Volturino (Foggia), fra quelli da consolidare a cura e spese dello Stato."
 urn: urn:nir:stato:decreto.del.presidente.della.repubblica:1962-05-16;840
 codice_redazionale: 062U0840
-stato_atto: ignoto
-versione_data: null
+stato_atto: vigente
+versione_data: 1962-08-04
 entrata_in_vigore: null
 abrogazione_data: null
-fonte_versione: originale
-vigente: false
+fonte_versione: vigente
+vigente: true
+data_pubblicazione: 1962-07-20
+fonte: Normattiva
+fonte_url: null
+acquisito_il: null
 ---
 <a id="art-1" data-akn-name="article"></a>
 ## Art. 1.

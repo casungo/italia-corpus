@@ -6,12 +6,16 @@ data: 1961-03-16
 titolo: "Riconoscimento, agli effetti civili, della erezione della parrocchia dei SS.mi Pietro e Paolo, nella zona dell'E.U.R. del comune di Roma."
 urn: urn:nir:stato:decreto.del.presidente.della.repubblica:1961-03-16;237
 codice_redazionale: 061U0237
-stato_atto: ignoto
-versione_data: null
+stato_atto: vigente
+versione_data: 1961-05-02
 entrata_in_vigore: null
 abrogazione_data: null
-fonte_versione: originale
-vigente: false
+fonte_versione: vigente
+vigente: true
+data_pubblicazione: 1961-04-17
+fonte: Normattiva
+fonte_url: null
+acquisito_il: null
 ---
 <a id="art-1" data-akn-name="article"></a>
 ## Art. 1.

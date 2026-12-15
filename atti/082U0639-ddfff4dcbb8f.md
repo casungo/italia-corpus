@@ -6,12 +6,16 @@ data: 1982-03-30
 titolo: "Modificazioni allo statuto dell'Universita' degli studi di Bari."
 urn: urn:nir:stato:decreto.del.presidente.della.repubblica:1982-03-30;639
 codice_redazionale: 082U0639
-stato_atto: ignoto
-versione_data: null
+stato_atto: vigente
+versione_data: 1982-09-28
 entrata_in_vigore: null
 abrogazione_data: null
-fonte_versione: originale
-vigente: false
+fonte_versione: vigente
+vigente: true
+data_pubblicazione: 1982-09-13
+fonte: Normattiva
+fonte_url: null
+acquisito_il: null
 ---
 IL PRESIDENTE DELLA REPUBBLICA
 

@@ -6,12 +6,16 @@ data: 1972-08-29
 titolo: "Trasformazione del fine ed approvazione del nuovo statuto dell'istituto \"Fides\", con sede in Roma."
 urn: urn:nir:stato:decreto.del.presidente.della.repubblica:1972-08-29;722
 codice_redazionale: 072U0722
-stato_atto: ignoto
-versione_data: null
+stato_atto: vigente
+versione_data: 1972-12-16
 entrata_in_vigore: null
 abrogazione_data: null
-fonte_versione: originale
-vigente: false
+fonte_versione: vigente
+vigente: true
+data_pubblicazione: 1972-12-01
+fonte: Normattiva
+fonte_url: null
+acquisito_il: null
 ---
 <a id="art-1" data-akn-name="article"></a>
 ## Art. 1.

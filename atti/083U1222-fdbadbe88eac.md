@@ -6,12 +6,16 @@ data: 1983-10-28
 titolo: "Modificazioni allo statuto dell'Universita' degli studi di Torino."
 urn: urn:nir:stato:decreto.del.presidente.della.repubblica:1983-10-28;1222
 codice_redazionale: 083U1222
-stato_atto: ignoto
-versione_data: null
+stato_atto: vigente
+versione_data: 1984-06-02
 entrata_in_vigore: null
 abrogazione_data: null
-fonte_versione: originale
-vigente: false
+fonte_versione: vigente
+vigente: true
+data_pubblicazione: 1984-05-18
+fonte: Normattiva
+fonte_url: null
+acquisito_il: null
 ---
 IL PRESIDENTE DELLA REPUBBLICA
 
