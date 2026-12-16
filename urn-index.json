@@ -1050652,6 +1050652,12 @@
         "urn": "urn:nir:stato:decreto.legislativo:2026-11-18;227"
       }
     ],
+    "26G00247": [
+      {
+        "path": "atti/26G00247.md",
+        "urn": "urn:nir:stato:decreto.legislativo:2026-11-11;229"
+      }
+    ],
     "6100001R": [
       {
         "path": "atti/6100001R.md",
@@ -1378689,6 +1378695,10 @@
     "urn:nir:stato:decreto.legislativo:2026-11-06;211": {
       "codice_redazionale": "26G00231",
       "path": "atti/26G00231.md"
+    },
+    "urn:nir:stato:decreto.legislativo:2026-11-11;229": {
+      "codice_redazionale": "26G00247",
+      "path": "atti/26G00247.md"
     },
     "urn:nir:stato:decreto.legislativo:2026-11-18;227": {
       "codice_redazionale": "26G00245",
