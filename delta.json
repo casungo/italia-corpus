@@ -1,59 +1,126 @@
 {
   "added": [
     {
-      "path": "atti/26G00247.md",
-      "sha256": "6834127038104c954a8b526dee911eff00214587009ba5ce0af72a47e5c170a6"
+      "path": "atti/26G00248.md",
+      "sha256": "26f3b32cbcdbb8c8de9fc1be21df8093780e3e143f84ce21b9f16fca75dca400"
+    },
+    {
+      "path": "atti/26G00249.md",
+      "sha256": "5fcf2d5adcf7485fc39c4c510c3c598192c3c8fd11691d9b2ccf7a0fbe6fa1ee"
+    },
+    {
+      "path": "atti/26G00250.md",
+      "sha256": "961eb48e6613687f4e9a4edf485b0615a00fc9dc5549329c4f89f4b4a1cc8dbb"
+    },
+    {
+      "path": "atti/26G00251.md",
+      "sha256": "f843f1e16df4b7a0e07b5f8760e0c537b95bc0be7f6916b618ffaebf77a4f8b6"
     }
   ],
-  "from": "2026-12-15",
+  "from": "2026-12-16",
   "modified": [
     {
-      "after": "1d7e83602bd41fa6d10d797dabfd3a4949d349c4a82828911c65500b11deba45",
-      "before": "76b1dcc0dd0ef8c391fd576b24db80dae59e9e4e4d64f2cf6b265b00ce44fbd5",
+      "after": "3190667c0c16eeb4a1115851ee42149e058161fcedc9fa43245283b9e06765a3",
+      "before": "27dccf54f1fc1cbb57446b9a5a830b52b32824197943b18298b2c057f1d00155",
+      "path": "atti/003G0201.md"
+    },
+    {
+      "after": "1ecb50fe57ea0b11057179e73f114e66591b33b40a7c27dd90cb0e67a0b27992",
+      "before": "52a696d4496114e791ebd392306390223c7fdf3113d88e99a8f81dd3a2b7c880",
+      "path": "atti/007G0187.md"
+    },
+    {
+      "after": "c323e5d2c0e1b9338ba2ccceaa19061678f8e111d08e4d781d36b6919219853a",
+      "before": "1d7e83602bd41fa6d10d797dabfd3a4949d349c4a82828911c65500b11deba45",
       "path": "atti/009G0201.md"
     },
     {
-      "after": "2339504fc17e7c1f15eb4c9728f9cd87fd06982a62d8337f7e656e3c788a7137",
-      "before": "85ef3f3f935854ba27d95cc25d4edc2f1c7de248d0b22f2e6fc68e2562ea80dc",
+      "after": "8447d0503ab3209f317eb480174ad0c4fb720f718dfa1d2afc4222825da0bcff",
+      "before": "2339504fc17e7c1f15eb4c9728f9cd87fd06982a62d8337f7e656e3c788a7137",
       "path": "atti/031U0889.md"
     },
     {
-      "after": "f5921b1d84939af166d2283ba752a273326813616d2b8fb627b3efe9b68c8a83",
-      "before": "217a6f20a343d55cd77307d436bc69391d76e11208fc1a9610e35f44f9047f23",
+      "after": "65f16307867f92da7738f38129744943d4c25dd582ce3505b5e01ec9d7f2189d",
+      "before": "f5921b1d84939af166d2283ba752a273326813616d2b8fb627b3efe9b68c8a83",
       "path": "atti/035U1071.md"
     },
     {
-      "after": "dfdf309eae5db3b715ed0b0308a0179d3f9cfc11fe09e148dd84e77955fd7639",
-      "before": "536814d68e1cc3348784ca2a53bb85f70c34ceb1e58d10e9c742746b2c496532",
+      "after": "40cd7c95f960656b0caf1b39ec2774121cdf36b39845df1722fcfcb333ce0b0f",
+      "before": "dfdf309eae5db3b715ed0b0308a0179d3f9cfc11fe09e148dd84e77955fd7639",
       "path": "atti/047U0001-a04936fb69e7.md"
     },
     {
-      "after": "8b76e168e9b886cf270af793d8e00b262d5d23644e1c0129edacefaf6e4e2d20",
-      "before": "e3cf81b24c69393c36ba31075797edf508df570ba5f291b892225a33b477ccad",
+      "after": "3601d7aadc9ea2eaf6aff3d855a541f7017498c4076baa16244231c8a7643a49",
+      "before": "8b76e168e9b886cf270af793d8e00b262d5d23644e1c0129edacefaf6e4e2d20",
       "path": "atti/062U1643.md"
     },
     {
-      "after": "4c49124bf4b99d43b4df2b68a9e99ec111989a800b774ea9ab19621ada41c8a4",
-      "before": "a60224133a3a32dfe05fe0079a523d3eda50d24666056c67b961b4c860ff34fa",
+      "after": "89d93bbfd2ffc835ce18470949c355b2e9897f2a800e9403153a8e955937f61a",
+      "before": "4c49124bf4b99d43b4df2b68a9e99ec111989a800b774ea9ab19621ada41c8a4",
       "path": "atti/081U0689.md"
     },
     {
-      "after": "f910bb5c9d844d3a59c962e26489435cc449c35452983982e421914791ec1dbb",
-      "before": "a6700c3345306d0dac30e82c066d1890e373566340adfdb8ec39a5edbdc4be2c",
+      "after": "6918d03442399df32d86f32ef44545afedd07cde4ded8311f4d7245f9690c5fd",
+      "before": "f910bb5c9d844d3a59c962e26489435cc449c35452983982e421914791ec1dbb",
       "path": "atti/088G0458.md"
     },
     {
-      "after": "b35c7c6c51c1766712aaaeb80b96cd57b14bd0d2dcdf894c3c418b3ba3641caf",
-      "before": "4f15d0633a5f8db485f5297028b5f63c6ddce0648d5c98df751a575298a0f805",
+      "after": "9e43631654c130dcab521df4a1063a9644f0e06347e3b9d8ba8ced9feb70235e",
+      "before": "b35c7c6c51c1766712aaaeb80b96cd57b14bd0d2dcdf894c3c418b3ba3641caf",
       "path": "atti/090G0294.md"
     },
     {
-      "after": "888e423d3a1e62c057560fdb98c58f59d2cf91c19451561c21605f23019bfa94",
-      "before": "251b6a787533047be962e2cf82b4672a98d92a9431d24abbc2a2a51e37a50f06",
+      "after": "e67f7840d41e26f0317c3ec276ce6f0f6309fecfa84d9a06b342dabd3c78f84f",
+      "before": "aba593e3822064c848debb176706ee419e7d5554ab6974aa603da456b4ed4804",
+      "path": "atti/14G00064.md"
+    },
+    {
+      "after": "05b3a98cd651816adb9d889917cdb46faeaed7d22aaef25897fda0bae9b9fa72",
+      "before": "880f3e93da46748b47dfdd17d8a113c4d06e91c21d4061c6a062e0486207a6e6",
+      "path": "atti/17G00182.md"
+    },
+    {
+      "after": "28b9b529b613820a9bcdba218aa455498fbccb6e78d7b917b682670df5f75522",
+      "before": "888e423d3a1e62c057560fdb98c58f59d2cf91c19451561c21605f23019bfa94",
       "path": "atti/18A00716.md"
+    },
+    {
+      "after": "e4e45de59efd9af65c60571dd14649b5d151611c3acb7326a9f2c089281018e7",
+      "before": "70f6acb0548b5bfc799f9ed76c62f674dbebf7a38b2827d68160afb66896da54",
+      "path": "atti/18G00063.md"
+    },
+    {
+      "after": "43f104ee948cba5b77ebe455199cc0c6b601b7e1fc1e7b416f55bc76568df1c3",
+      "before": "23652ebac962c37cafb3e83fc47d7bd0c63363fcaf744c7f2f17e8cb97edb5b9",
+      "path": "atti/18G00064.md"
+    },
+    {
+      "after": "b39936bc83bec932aac8304657d5a4fcbed4688daa00e8051811a5b40be5b56c",
+      "before": "5e53e5e34bcf718a5294b4e31f6826ee5986fd40052b14ad408d11f0434521c3",
+      "path": "atti/22G00065.md"
+    },
+    {
+      "after": "6960f5b97b41faaf393506134c1080ec723fa0cd5d5fc075ef7ecd0e04a6031f",
+      "before": "a717907b6ddfe0107f624ec1fad208079d6a2d31d289d26e697a5765e1824b02",
+      "path": "atti/22G00066.md"
+    },
+    {
+      "after": "c86f06e5f0473d0c185f44f1a4f7f27c1987f35dfa6af895a046543aedcf63e0",
+      "before": "f81a77abc60024a188eebd5de90578843f5347fee734c35368d752aa931879cb",
+      "path": "atti/25G00045.md"
+    },
+    {
+      "after": "051e241264816a413db9decba383c56ace27796d49e5572b49aed9dd4006994e",
+      "before": "b17d41438f9b87a96572ee301122b78548696423415aba2cccad6bd62eb76104",
+      "path": "atti/25G00046.md"
+    },
+    {
+      "after": "540cea64864e942d4c0d2311e05b18d0d65254547b2d3a7ccda54314e0986e36",
+      "before": "13887943dce1a6319c1644ae70d5093ef1544f0e3c69cb4533f9dda32e76a51c",
+      "path": "atti/26G00245.md"
     }
   ],
   "removed": [],
   "schema_version": 4,
-  "to": "2026-12-16"
+  "to": "2026-12-19"
 }

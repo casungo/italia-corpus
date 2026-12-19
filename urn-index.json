@@ -1050658,6 +1050658,30 @@
         "urn": "urn:nir:stato:decreto.legislativo:2026-11-11;229"
       }
     ],
+    "26G00248": [
+      {
+        "path": "atti/26G00248.md",
+        "urn": "urn:nir:stato:legge:2026-12-14;230"
+      }
+    ],
+    "26G00249": [
+      {
+        "path": "atti/26G00249.md",
+        "urn": "urn:nir:cultura.ministero:decreto:2026-09-24;232"
+      }
+    ],
+    "26G00250": [
+      {
+        "path": "atti/26G00250.md",
+        "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2026-07-16;233"
+      }
+    ],
+    "26G00251": [
+      {
+        "path": "atti/26G00251.md",
+        "urn": "urn:nir:stato:decreto.legislativo:2026-12-15;231"
+      }
+    ],
     "6100001R": [
       {
         "path": "atti/6100001R.md",
@@ -1138235,6 +1138259,10 @@
     "urn:nir:cultura.ministero:decreto:2024-01-17;52": {
       "codice_redazionale": "24G00069",
       "path": "atti/24G00069.md"
+    },
+    "urn:nir:cultura.ministero:decreto:2026-09-24;232": {
+      "codice_redazionale": "26G00249",
+      "path": "atti/26G00249.md"
     },
     "urn:nir:ecologica.ministero.transizione:decreto:2022-08-25;164": {
       "codice_redazionale": "22G00171",
@@ -1344060,6 +1344088,10 @@
       "codice_redazionale": "26G00171",
       "path": "atti/26G00171.md"
     },
+    "urn:nir:stato:decreto.del.presidente.della.repubblica:2026-07-16;233": {
+      "codice_redazionale": "26G00250",
+      "path": "atti/26G00250.md"
+    },
     "urn:nir:stato:decreto.del.presidente.della.repubblica:2026-08-04;183": {
       "codice_redazionale": "26G00198",
       "path": "atti/26G00198.md"
@@ -1378707,6 +1378739,10 @@
     "urn:nir:stato:decreto.legislativo:2026-11-25;216": {
       "codice_redazionale": "26G00237",
       "path": "atti/26G00237.md"
+    },
+    "urn:nir:stato:decreto.legislativo:2026-12-15;231": {
+      "codice_redazionale": "26G00251",
+      "path": "atti/26G00251.md"
     },
     "urn:nir:stato:decreto.luogotenenziale:1915-01-03;1170": {
       "codice_redazionale": "015U1170",
@@ -1498979,6 +1499015,10 @@
     "urn:nir:stato:legge:2026-11-30;221": {
       "codice_redazionale": "26G00243",
       "path": "atti/26G00243.md"
+    },
+    "urn:nir:stato:legge:2026-12-14;230": {
+      "codice_redazionale": "26G00248",
+      "path": "atti/26G00248.md"
     },
     "urn:nir:stato:regio.decreto.legge:1913-12-18;1453": {
       "codice_redazionale": "013U1453",

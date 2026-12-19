@@ -6,9 +6,9 @@
       "xml_received": 39
     },
     "Atti di recepimento direttive UE": {
-      "articles": 17941,
-      "converted": 1101,
-      "xml_received": 1101
+      "articles": 17946,
+      "converted": 1102,
+      "xml_received": 1102
     },
     "Atti normativi abrogati (in originale)": {
       "articles": 640453,
@@ -26,9 +26,9 @@
       "xml_received": 1735
     },
     "DL e leggi di conversione": {
-      "articles": 46310,
-      "converted": 9760,
-      "xml_received": 9760
+      "articles": 46311,
+      "converted": 9761,
+      "xml_received": 9761
     },
     "DL proroghe": {
       "articles": 1231,
@@ -41,14 +41,14 @@
       "xml_received": 363
     },
     "DPR": {
-      "articles": 150725,
-      "converted": 47765,
-      "xml_received": 47765
+      "articles": 150734,
+      "converted": 47766,
+      "xml_received": 47766
     },
     "Decreti Legislativi": {
-      "articles": 50430,
-      "converted": 2942,
-      "xml_received": 2942
+      "articles": 50678,
+      "converted": 2943,
+      "xml_received": 2943
     },
     "Decreti legislativi luogotenenziali": {
       "articles": 7133,
@@ -116,9 +116,9 @@
       "xml_received": 1943
     },
     "Regolamenti ministeriali": {
-      "articles": 18028,
-      "converted": 2089,
-      "xml_received": 2089
+      "articles": 18029,
+      "converted": 2090,
+      "xml_received": 2090
     },
     "Testi Unici": {
       "articles": 27072,
@@ -128,14 +128,14 @@
   },
   "by_type": {
     "COSTITUZIONE": 1,
-    "DECRETO": 2144,
+    "DECRETO": 2145,
     "DECRETO DEL CAPO DEL GOVERNO": 18,
     "DECRETO DEL CAPO PROVVISORIO DELLO STATO": 828,
     "DECRETO DEL DUCE": 4,
     "DECRETO DEL DUCE DEL FASCISMO, CAPO DEL GOVERNO": 36,
     "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI": 363,
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA": 47765,
-    "DECRETO LEGISLATIVO": 2942,
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA": 47766,
+    "DECRETO LEGISLATIVO": 2943,
     "DECRETO LEGISLATIVO DEL CAPO PROVVISORIO DELLO STATO": 878,
     "DECRETO LEGISLATIVO LUOGOTENENZIALE": 1216,
     "DECRETO LEGISLATIVO PRESIDENZIALE": 2,
@@ -147,7 +147,7 @@
     "DETERMINAZIONE DEL COMMISSARIO PER LA PRODUZIONE BELLICA": 1,
     "DETERMINAZIONE DEL COMMISSARIO PER LE FINANZE": 1,
     "DETERMINAZIONE INTERCOMMISSARIALE": 1,
-    "LEGGE": 23409,
+    "LEGGE": 23410,
     "LEGGE COSTITUZIONALE": 50,
     "ORDINANZA": 2,
     "REGIO DECRETO": 90983,
@@ -322,182 +322,182 @@
     "2023": 176,
     "2024": 161,
     "2025": 154,
-    "2026": 149,
+    "2026": 153,
     "igno": 1
   },
   "collection_status": {
     "Atti di attuazione Regolamenti UE": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-14",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Atti di recepimento direttive UE": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-03",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-17",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Atti normativi abrogati (in originale)": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Codici": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "DL decaduti": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "DL e leggi di conversione": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 1,
       "status": "refreshed"
     },
     "DL proroghe": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "DPCM": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "DPR": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 9,
       "status": "refreshed"
     },
     "Decreti Legislativi": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 3,
       "status": "refreshed"
     },
     "Decreti legislativi luogotenenziali": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Fonti supplementari Gazzetta": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
       "edition_label": null,
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Fonti supplementari Normattiva": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
       "edition_label": null,
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Leggi contenenti deleghe": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Leggi costituzionali": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Leggi delega e relativi provvedimenti delegati": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Leggi di delegazione europea": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Leggi di ratifica": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Leggi finanziarie e di bilancio": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-09",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Regi decreti": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Regi decreti legislativi": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Regolamenti di delegificazione": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Regolamenti governativi": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Regolamenti ministeriali": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     },
     "Testi Unici": {
-      "checked_at": "2026-12-16T20:01:13+00:00",
-      "edition_label": "2026-12-16",
-      "last_successful_refresh": "2026-12-16T20:01:13+00:00",
+      "checked_at": "2026-12-19T19:37:02+00:00",
+      "edition_label": "2026-12-19",
+      "last_successful_refresh": "2026-12-19T19:37:02+00:00",
       "preserved_documents": 0,
       "status": "refreshed"
     }
@@ -507,16 +507,16 @@
     "requested": 23
   },
   "counts": {
-    "acts": 191068,
-    "articles": 939908,
-    "duplicates": 97347,
-    "external_links": 228391,
-    "internal_links": 921300,
+    "acts": 191072,
+    "articles": 940167,
+    "duplicates": 97348,
+    "external_links": 228514,
+    "internal_links": 921694,
     "skipped": 0,
     "unresolved_links": 0,
-    "xml_received": 288415
+    "xml_received": 288420
   },
-  "coverage_date": "2026-12-16",
+  "coverage_date": "2026-12-19",
   "data_schema_version": 5,
   "document_articles": {
     "atti/0000001R.md": 1,
@@ -177013,6 +177013,10 @@
     "atti/26G00243.md": 1,
     "atti/26G00245.md": 5,
     "atti/26G00247.md": 30,
+    "atti/26G00248.md": 1,
+    "atti/26G00249.md": 1,
+    "atti/26G00250.md": 9,
+    "atti/26G00251.md": 248,
     "atti/6100001R.md": 1,
     "atti/6100002R.md": 3,
     "atti/6100005R.md": 1,
@@ -194835,7 +194839,7 @@
     "atti/003G0196.md": "116897448be90e18b23a469ed2bcc144a6e725cfaa3eeda526041400ab86f19a",
     "atti/003G0197.md": "aac5ad3c8cf9a24bfbe701a1355a469bdde264ae96df2f55d56ea19a3bbb9321",
     "atti/003G0200.md": "3371678e10f4484b9e1e98235c1b902ac5cf044ba775c54ae1f8cdb183472a3e",
-    "atti/003G0201.md": "27dccf54f1fc1cbb57446b9a5a830b52b32824197943b18298b2c057f1d00155",
+    "atti/003G0201.md": "3190667c0c16eeb4a1115851ee42149e058161fcedc9fa43245283b9e06765a3",
     "atti/003G0203.md": "8b876c08a24f2af68223fd44be60dddbe528fb216453782a3ade1534406b82d7",
     "atti/003G0204.md": "6986a67460304851dffac21bca33afe473dd9c7d0976c6c0f67641ee39eb31eb",
     "atti/003G0205.md": "25b3b1876623c63add84021a5f28afa4b6248361142700dfef0b88405fcdae46",
@@ -198542,7 +198546,7 @@
     "atti/007G0184.md": "ddbfca6d92e32453f7bc744ac7b2f331b26d3bc3ef7844a42db64fdc233fe7c2",
     "atti/007G0185.md": "a571c850135e2399f3fdd5165cb73d00a1452815ff187411bf5b7907f1b31da3",
     "atti/007G0186.md": "9d70c8cee6f4c3c2ebf9d5606b19d551e95e7b954a302d3e631cf45cb40a1477",
-    "atti/007G0187.md": "52a696d4496114e791ebd392306390223c7fdf3113d88e99a8f81dd3a2b7c880",
+    "atti/007G0187.md": "1ecb50fe57ea0b11057179e73f114e66591b33b40a7c27dd90cb0e67a0b27992",
     "atti/007G0188.md": "027dc6fc5adb54423c64dedd5485579444f78af92287c96f2dbaa8eef5c39c32",
     "atti/007G0189.md": "f8205091c6ab229552496a0a2915a4c4ef82ef7e1f1b2663dfa9e8f7c4110309",
     "atti/007G0190.md": "a2451d91f443afadb4dc40924858e6ab16c9f151470a1f804370e5daba1bc166",
@@ -200652,7 +200656,7 @@
     "atti/009G0197.md": "d92c572843f765bb8b3fcad3513533c588281fd58698e88b3d49d46f4f652f82",
     "atti/009G0198.md": "78409c4bb2029e16fdb4ee53cab70fb4c5972cf79a8284e733489f6cab4893af",
     "atti/009G0199.md": "332d5ef6742a2dbde165ba6b6d77461da7570e691f14f1afae88ed276ebbe45b",
-    "atti/009G0201.md": "1d7e83602bd41fa6d10d797dabfd3a4949d349c4a82828911c65500b11deba45",
+    "atti/009G0201.md": "c323e5d2c0e1b9338ba2ccceaa19061678f8e111d08e4d781d36b6919219853a",
     "atti/009G0204.md": "60185da1a0f0a9a00a6b35d9b37a390e9f157643b813e85868eb65260f9af425",
     "atti/009G0205.md": "3efe741f4e81a3aa2886012fe84888a1b9f327d545a3947a6aece9de60c3bff2",
     "atti/009G0206.md": "18d968da8e944696c8f07b6c0140b415ac755d036f6cfcf2764ee47bf56fa61f",
@@ -248900,7 +248904,7 @@
     "atti/031U0886.md": "9a57ac0f2264384449ef00f6509f878a56301d4184ba0750eec5652ccd5a05df",
     "atti/031U0887.md": "9809843d897258644e44af375f9f90fd488f2138d70f8eeb2f53fdf7a3962c22",
     "atti/031U0888.md": "80120ac2c7df43ad05b14b385b21b1ab593c9f699e4ed63a4571f0f5ca0510cb",
-    "atti/031U0889.md": "2339504fc17e7c1f15eb4c9728f9cd87fd06982a62d8337f7e656e3c788a7137",
+    "atti/031U0889.md": "8447d0503ab3209f317eb480174ad0c4fb720f718dfa1d2afc4222825da0bcff",
     "atti/031U0890.md": "b8926f946775f68d70d731df7208f391468140c2b3075818d62787eda9f98ed7",
     "atti/031U0891.md": "81d37526a80d435e2062b7e6f483902a37136773e985cda526eacc45c9bd6658",
     "atti/031U0892.md": "ca7d254ea5fc5474b5c34d5976dffc28e067abfe608a8cd15d04c39947087c70",
@@ -257830,7 +257834,7 @@
     "atti/035U1068.md": "83e78d738196645eb86b3acaa4032488f6c6c1cc9b860ee27efbc5d8409a9216",
     "atti/035U1069.md": "c61b24c292b7465926e289ee6d2b3ab23f6bf95605292abaff92c0edaf077379",
     "atti/035U1070.md": "2cf0945dacac77a1977320d0c02ba009eeb1bf02d27d53f559853ba2da377c69",
-    "atti/035U1071.md": "f5921b1d84939af166d2283ba752a273326813616d2b8fb627b3efe9b68c8a83",
+    "atti/035U1071.md": "65f16307867f92da7738f38129744943d4c25dd582ce3505b5e01ec9d7f2189d",
     "atti/035U1072.md": "9d4d0f616b155348e2c720c40bfd4bd224e7753ca5cffdfb27b265ceadb07180",
     "atti/035U1073.md": "8c35e689a367c68e6a08d1d55e0b3274d1ea32f08be884c9c540b260608d858f",
     "atti/035U1074.md": "2fbe8035174b1c910c5d9f919593b063711ba14c6885c4f11090bb0d5de42fff",
@@ -278102,7 +278106,7 @@
     "atti/046U0843.md": "a30f49094a31064f97fb15699c2f9e94d2400dca65294bbfbfefcbcb089fc58b",
     "atti/046U0844.md": "3a73e4e9f0dcdbf3f662ae1d2676cd7220de41a68c768a0c8ba9b5326953c6b5",
     "atti/047C0003.md": "feb9d21b57b83f7c0fbc9a59185be0c570a7e5627d2b547c5e69e4fc5d31a060",
-    "atti/047U0001-a04936fb69e7.md": "dfdf309eae5db3b715ed0b0308a0179d3f9cfc11fe09e148dd84e77955fd7639",
+    "atti/047U0001-a04936fb69e7.md": "40cd7c95f960656b0caf1b39ec2774121cdf36b39845df1722fcfcb333ce0b0f",
     "atti/047U0001.md": "ba26dc96d0a0f25bdbe87767c6de0723a36c71615d559f89547d982b38b3d152",
     "atti/047U0002.md": "eae8a8968919768675b0f77cd2906c9bc420d020bef8c6ebac4a979eaf199c84",
     "atti/047U0003.md": "57fc65287132d0ee6b4ee53d3e8def0560e4c6b2ebbc4d267e6f183561bcff81",
@@ -304548,7 +304552,7 @@
     "atti/062U1640.md": "8703ce09186667db945700453f060e95907816d87de5dc98dc39b98b6506760c",
     "atti/062U1641.md": "ad518b6769c20156c1f3c9be39f82e2b6ff17d8bc0e85068766b5dd559dde1b7",
     "atti/062U1642.md": "532a2e8790d2e0c637f96dee4a1c0209d414bf358645863a42d4c14087527c30",
-    "atti/062U1643.md": "8b76e168e9b886cf270af793d8e00b262d5d23644e1c0129edacefaf6e4e2d20",
+    "atti/062U1643.md": "3601d7aadc9ea2eaf6aff3d855a541f7017498c4076baa16244231c8a7643a49",
     "atti/062U1644.md": "93a1b54ebcd26cfa6b3efe934b4d0c2e1978c5379550dcb3cf97b78a8ad3681a",
     "atti/062U1645.md": "9d3bf38d5dd9bce58b5d3f2f1b3a43ee6d04767029c1767676ffc98c8ab47f33",
     "atti/062U1648.md": "f28e2c08f5ab9cae6d0643dc12b1c8677c08cbc3dd50413261df24558ce8893a",
@@ -340845,7 +340849,7 @@
     "atti/081U0686.md": "85a805ad4c8c25441df87fa5b2584e888ae2d3dccf9b37e10e70eb424085b9ac",
     "atti/081U0687.md": "2dbc6cab4c887b19e40b76c3cc519853e91fc7e3de138634717ad3a19bfdf7fc",
     "atti/081U0688.md": "2ab134a11e29b16fb3bad24dd7019fc9c69674c68b5a6a793ac2bbd8c6f49f2f",
-    "atti/081U0689.md": "4c49124bf4b99d43b4df2b68a9e99ec111989a800b774ea9ab19621ada41c8a4",
+    "atti/081U0689.md": "89d93bbfd2ffc835ce18470949c355b2e9897f2a800e9403153a8e955937f61a",
     "atti/081U0691.md": "7e7ec4d795ff7408f5547c857f474508553c9b02d8f8c83688269a8f54ee309f",
     "atti/081U0692.md": "6556a4ed3278c821ba2b9068482990f3be69768a71f6f78f57131a74dd398e96",
     "atti/081U0693.md": "5951a54b6d735ce1189a6510d1f9b4456cd35b9147bc78145722ff9957a2c883",
@@ -351727,7 +351731,7 @@
     "atti/088G0455.md": "d3157dab339a2dc4389921757c23f3033adb43149d02519223024effca947ca1",
     "atti/088G0456.md": "32283a228103f1d0f5c126c68c74624279f947462177d752c38b58001ae6f6b6",
     "atti/088G0457.md": "52aa00ffd73731ae7375bf4157806763fd9b477130fd42d46466a6419162e22b",
-    "atti/088G0458.md": "f910bb5c9d844d3a59c962e26489435cc449c35452983982e421914791ec1dbb",
+    "atti/088G0458.md": "6918d03442399df32d86f32ef44545afedd07cde4ded8311f4d7245f9690c5fd",
     "atti/088G0459.md": "8392928cb6c1ac6b0cc5f708d7e2ac6763dda51c6f5a577ce6313a64a40adeab",
     "atti/088G0460.md": "cb905a50b3231b46dea7d5ea49b72bae9b675e5bc645ba97a0f919aab6d22d8a",
     "atti/088G0461.md": "3b13ab2df02179a3f388e09a79480d59efadb63faeaca9c562fcd53e72d80126",
@@ -354340,7 +354344,7 @@
     "atti/090G0288.md": "3f7b6bede46bc75682c41766f6e3323195563edb34c85ea0d99e5b7e2731775c",
     "atti/090G0289.md": "3f57194b56ec51e957871aff38233291a10c2eca5b897c4ec4a300bcf372d347",
     "atti/090G0290.md": "67fdb8ee23a4245fd8523c026398d815fb0a000b796fd38c25ed1489ba7c0d49",
-    "atti/090G0294.md": "b35c7c6c51c1766712aaaeb80b96cd57b14bd0d2dcdf894c3c418b3ba3641caf",
+    "atti/090G0294.md": "9e43631654c130dcab521df4a1063a9644f0e06347e3b9d8ba8ced9feb70235e",
     "atti/090G0295.md": "8c05aff66ea14d24d2583e9af327e63dd50b4a62cc20bc242aa65a24166ec6bf",
     "atti/090G0298.md": "b4057db4a9a7c61cee8de039a063d4dc1d43dcbc2619f8b7ba783d109530881c",
     "atti/090G0299.md": "3dda8b1668398d33272682329be0ad9dc36492d56ecd6907884ebd2268dd2048",
@@ -365984,7 +365988,7 @@
     "atti/14G00061.md": "0e2be6356fad9842f3729e336a01207b8ae80e7a665df5b5a63b221e052dac5d",
     "atti/14G00062.md": "1432b9e358d6dca12e725db878f9861151aa2d0dd91510c7535326f6549a5289",
     "atti/14G00063.md": "eb4b3434175574566014cabee4e624930d0288b3f526af61dbac9d2f5f617d28",
-    "atti/14G00064.md": "aba593e3822064c848debb176706ee419e7d5554ab6974aa603da456b4ed4804",
+    "atti/14G00064.md": "e67f7840d41e26f0317c3ec276ce6f0f6309fecfa84d9a06b342dabd3c78f84f",
     "atti/14G00065.md": "372e5ed830981decfcf5b7571d7a6807b150224924d2961fb83792c2515b98a0",
     "atti/14G00067.md": "4d5542b6c0f0c045b5c3cdd6308840c6a889506d50c3a7e114e70215dd677a26",
     "atti/14G00068.md": "8f21a171598ff33b6377df4ea383a217daf414ae402aac234dfb37fd07d0990a",
@@ -366658,7 +366662,7 @@
     "atti/17G00178.md": "7e65cde4b50e76ab508e0880bc9c6c3ef0980e4c1b31782dff3efdd908b1ed96",
     "atti/17G00179.md": "d30914b62b425ae120832228378e6c28938313cbe3580ea2c29ebfb7fa1fe86a",
     "atti/17G00180.md": "e31eb01924d12d5b28a8721c29ad9bd9565154f05874e07aee49131db68d951c",
-    "atti/17G00182.md": "880f3e93da46748b47dfdd17d8a113c4d06e91c21d4061c6a062e0486207a6e6",
+    "atti/17G00182.md": "05b3a98cd651816adb9d889917cdb46faeaed7d22aaef25897fda0bae9b9fa72",
     "atti/17G00183.md": "9cc8f67fbb52723389bf39acd135ac5eeb09d4df35ac29ddbb83f61d2b6b570f",
     "atti/17G00184.md": "df2f039acfbf4ba4a47bc5f9db49e58dd83826747d621206d77198d0641645e6",
     "atti/17G00186.md": "9a0f3babba3c17ad8f0c92949553ddf3bd3ad449af287828ced0d4e1c912c3d3",
@@ -366696,7 +366700,7 @@
     "atti/17G00223.md": "87761c5ec4676f68037ff91d914cefc904257b5b641015cc9a32402b64e9f380",
     "atti/17G00228.md": "684a86beda0c1cad11c36757315086247fcf8ab40e317bc667915ed02d448e7f",
     "atti/17G00229.md": "ab84e0d2413aaf99047fce2005aa0d15ccbfc2baca4b538d9a1f54989e7b3dfe",
-    "atti/18A00716.md": "888e423d3a1e62c057560fdb98c58f59d2cf91c19451561c21605f23019bfa94",
+    "atti/18A00716.md": "28b9b529b613820a9bcdba218aa455498fbccb6e78d7b917b682670df5f75522",
     "atti/18G00001.md": "1ebd2881019187aee6bf1fa97a8e9d19fe089c32ca8c5a03d2f7f50ca616ad0d",
     "atti/18G00002.md": "01c9b0f6d368e7f47a566fee744c4dcdd115faf0210e97f45621a515f2f15761",
     "atti/18G00003.md": "0fa2079ba3ee40217c1c95e19be69c40acb96abcf3f4376fd0f8335c425dc24d",
@@ -366747,8 +366751,8 @@
     "atti/18G00060.md": "f411eac487703379c29b282dcc7286d2de4ae3745b29328a4ebc78af62e2e8a4",
     "atti/18G00061.md": "2d187c846e8ec0a391e307a5b01a9d76acddf516571ae3314ef6f780ccff6b0d",
     "atti/18G00062.md": "cd124d7322180c5affcc85af9ce257b55077723953693b6d8e89858b62b1dad0",
-    "atti/18G00063.md": "70f6acb0548b5bfc799f9ed76c62f674dbebf7a38b2827d68160afb66896da54",
-    "atti/18G00064.md": "23652ebac962c37cafb3e83fc47d7bd0c63363fcaf744c7f2f17e8cb97edb5b9",
+    "atti/18G00063.md": "e4e45de59efd9af65c60571dd14649b5d151611c3acb7326a9f2c089281018e7",
+    "atti/18G00064.md": "43f104ee948cba5b77ebe455199cc0c6b601b7e1fc1e7b416f55bc76568df1c3",
     "atti/18G00065.md": "238baf9017a52f5f09b6403e4948d069164ef7e22dd2114d2e3eae14a0f62d18",
     "atti/18G00066.md": "fb87a99de8f5faacf543a048402eb19f45acf7498141541085e903c38c8c9b15",
     "atti/18G00068.md": "5c485e5a9b67aae555043a6f0ad28bba372f8f364cb3ef42a1a5fd376f47dbee",
@@ -367388,8 +367392,8 @@
     "atti/22G00061.md": "fbb42a6b5d9d201be2c28adb2bbe8ee7126806aa05787e6145c5cd860095fc6d",
     "atti/22G00063.md": "f80acffd5ae66274828c059379f3b75f382e76f73c616dbb2ef64f6add7d2923",
     "atti/22G00064.md": "02a3877e824b2e193a4109bbff77029142f84a5adeade285b5dda734f67f6e9b",
-    "atti/22G00065.md": "5e53e5e34bcf718a5294b4e31f6826ee5986fd40052b14ad408d11f0434521c3",
-    "atti/22G00066.md": "a717907b6ddfe0107f624ec1fad208079d6a2d31d289d26e697a5765e1824b02",
+    "atti/22G00065.md": "b39936bc83bec932aac8304657d5a4fcbed4688daa00e8051811a5b40be5b56c",
+    "atti/22G00066.md": "6960f5b97b41faaf393506134c1080ec723fa0cd5d5fc075ef7ecd0e04a6031f",
     "atti/22G00067.md": "34a0a0cdc26fd30ed682e1dde7e59496d7e7aa463d55a970ceaff149d03d48da",
     "atti/22G00068.md": "359ffaabda54b063bde332f3f81630c587a02a12701b1a41c7935228dec71c66",
     "atti/22G00071.md": "0a8325cee346884c1842f71bf14ba560cc3b4331f5a0f5d60867d60829558685",
@@ -367888,8 +367892,8 @@
     "atti/25G00041.md": "be39b09d5e114de9ad20f7edfb972719aff73893453e5e4b5bc0bd79a47ce8f3",
     "atti/25G00043.md": "57e81a694bf9c15dbd6ddfc3cf639f6ec2ed84146418308e73f0c55cf091a069",
     "atti/25G00044.md": "94b0c0cdb3ac9774e1a87649c760d33c1ea9ea56ef58a146e07540f3b2635dc1",
-    "atti/25G00045.md": "f81a77abc60024a188eebd5de90578843f5347fee734c35368d752aa931879cb",
-    "atti/25G00046.md": "b17d41438f9b87a96572ee301122b78548696423415aba2cccad6bd62eb76104",
+    "atti/25G00045.md": "c86f06e5f0473d0c185f44f1a4f7f27c1987f35dfa6af895a046543aedcf63e0",
+    "atti/25G00046.md": "051e241264816a413db9decba383c56ace27796d49e5572b49aed9dd4006994e",
     "atti/25G00052.md": "6332fdcfda9a826e9751665d0018fd35022cc9bf0ea383923c7dae732c0ce62a",
     "atti/25G00061.md": "8a0483be02dde2f907f1d22ed36dec2e19a9efb062d73edf0ee1d7f734bc0ab3",
     "atti/25G00064.md": "101a6e1f8ac7381d0417da8d2394f6f16e47d387121f6c69396cad2f7b8f1fed",
@@ -368162,8 +368166,12 @@
     "atti/26G00241.md": "38d10654f5f58b13d834720c3b54d72ace049627768d5599aae0778ad665cffa",
     "atti/26G00242.md": "ad9808e6bb86fc04d53c984a8d5a1112529788408721ccab449f813828236904",
     "atti/26G00243.md": "94eb74597354f716570a48181cc0e4ba4fd0112af194f4667f79c88bdafa9b24",
-    "atti/26G00245.md": "13887943dce1a6319c1644ae70d5093ef1544f0e3c69cb4533f9dda32e76a51c",
+    "atti/26G00245.md": "540cea64864e942d4c0d2311e05b18d0d65254547b2d3a7ccda54314e0986e36",
     "atti/26G00247.md": "6834127038104c954a8b526dee911eff00214587009ba5ce0af72a47e5c170a6",
+    "atti/26G00248.md": "26f3b32cbcdbb8c8de9fc1be21df8093780e3e143f84ce21b9f16fca75dca400",
+    "atti/26G00249.md": "5fcf2d5adcf7485fc39c4c510c3c598192c3c8fd11691d9b2ccf7a0fbe6fa1ee",
+    "atti/26G00250.md": "961eb48e6613687f4e9a4edf485b0615a00fc9dc5549329c4f89f4b4a1cc8dbb",
+    "atti/26G00251.md": "f843f1e16df4b7a0e07b5f8760e0c537b95bc0be7f6916b618ffaebf77a4f8b6",
     "atti/6100001R.md": "730ebca5ad27709e0c72bc109389daa5af000879605a8dca46d7b3b625322019",
     "atti/6100002R.md": "e1ff72511f51670a5edc0140f84d12359cbf0823b41aabc3f4195cbfda83b9ea",
     "atti/6100005R.md": "c06f7a0a592f1b6ffa88ea7e913ac9b364faf2761445908f75839bca106c7fb5",
@@ -382740,7 +382748,7 @@
     "atti/99X03301.md": "cfef787a6e573953830b111d38c31e17f954b1fe3314884c3acd1a52c2b1e2cf"
   },
   "freshness_note": "coverage_date identifies the snapshot, not the validity or freshness of every act. An upstream edition label is not a content fingerprint. Unknown previous refreshes are null.",
-  "generated_at": "2026-12-16T20:01:13+00:00",
+  "generated_at": "2026-12-19T19:37:02+00:00",
   "known_gaps": [
     "Le NTC 2018 e il D.M. 9 marzo 2023 sono acquisiti come testi originari distinti e non vengono presentati come un consolidamento automatico"
   ],
