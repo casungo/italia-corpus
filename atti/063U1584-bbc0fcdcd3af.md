@@ -6,12 +6,12 @@ data: 1863-12-13
 titolo: "Di convocazione del Collegio elettorale di Lucera. (063U1584)"
 urn: urn:nir:stato:regio.decreto:1863-12-13;1584
 codice_redazionale: 063U1584
-stato_atto: vigente
+stato_atto: abrogato
 versione_data: 2010-12-16
 entrata_in_vigore: null
 abrogazione_data: null
 fonte_versione: vigente
-vigente: true
+vigente: false
 data_pubblicazione: 1863-12-24
 fonte: Normattiva
 fonte_url: null

@@ -6,12 +6,12 @@ data: 1881-02-03
 titolo: "Che convoca pel giorno 27 febbraio 1881 il 2° collegio elettorale di Como, per la nomina del proprio deputato. (081U0024)"
 urn: urn:nir:stato:regio.decreto:1881-02-03;24
 codice_redazionale: 081U0024
-stato_atto: vigente
+stato_atto: abrogato
 versione_data: 2011-02-10
 entrata_in_vigore: null
 abrogazione_data: null
 fonte_versione: vigente
-vigente: true
+vigente: false
 data_pubblicazione: 1881-02-07
 fonte: Normattiva
 fonte_url: null

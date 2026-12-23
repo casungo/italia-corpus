@@ -6,12 +6,12 @@ data: 1882-04-27
 titolo: "Che autorizza il comune di Pisa a riscuotere un dazio di consumo sui lavori di vetro e di cristallo. (082U0741)"
 urn: urn:nir:stato:regio.decreto:1882-04-27;741
 codice_redazionale: 082U0741
-stato_atto: vigente
+stato_atto: abrogato
 versione_data: 2011-02-10
 entrata_in_vigore: null
 abrogazione_data: null
 fonte_versione: vigente
-vigente: true
+vigente: false
 data_pubblicazione: 1882-06-14
 fonte: Normattiva
 fonte_url: null

@@ -6,12 +6,12 @@ data: 1863-05-03
 titolo: "Per l'estradizione dei malfattori che avendo commesso un reato a Malta sieno fuggiti nel territorio del Regno d'Italia e per altre disposizioni relative. (063U1230)"
 urn: urn:nir:stato:regio.decreto:1863-05-03;1230
 codice_redazionale: 063U1230
-stato_atto: vigente
+stato_atto: abrogato
 versione_data: 2010-12-16
 entrata_in_vigore: null
 abrogazione_data: null
 fonte_versione: vigente
-vigente: true
+vigente: false
 data_pubblicazione: 1863-05-06
 fonte: Normattiva
 fonte_url: null

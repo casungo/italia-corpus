@@ -6,12 +6,12 @@ data: 1862-04-06
 titolo: "Che trasferisce sotto la dipendenza del Ministero di Agricoltura, Industria e Commercio il servizio ed il personale forestale nell'Isola di Sardegna e nelle Provincie Modenesi. (062U0555)"
 urn: urn:nir:stato:regio.decreto:1862-04-06;555
 codice_redazionale: 062U0555
-stato_atto: vigente
+stato_atto: abrogato
 versione_data: 2011-02-10
 entrata_in_vigore: null
 abrogazione_data: null
 fonte_versione: vigente
-vigente: true
+vigente: false
 data_pubblicazione: 1862-05-01
 fonte: Normattiva
 fonte_url: null
