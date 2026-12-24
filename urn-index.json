@@ -1050682,6 +1050682,18 @@
         "urn": "urn:nir:stato:decreto.legislativo:2026-12-15;231"
       }
     ],
+    "26G00252": [
+      {
+        "path": "atti/26G00252.md",
+        "urn": "urn:nir:stato:legge:2026-12-18;234"
+      }
+    ],
+    "26G00253": [
+      {
+        "path": "atti/26G00253.md",
+        "urn": "urn:nir:stato:legge:2026-12-21;235"
+      }
+    ],
     "6100001R": [
       {
         "path": "atti/6100001R.md",
@@ -1499019,6 +1499031,14 @@
     "urn:nir:stato:legge:2026-12-14;230": {
       "codice_redazionale": "26G00248",
       "path": "atti/26G00248.md"
+    },
+    "urn:nir:stato:legge:2026-12-18;234": {
+      "codice_redazionale": "26G00252",
+      "path": "atti/26G00252.md"
+    },
+    "urn:nir:stato:legge:2026-12-21;235": {
+      "codice_redazionale": "26G00253",
+      "path": "atti/26G00253.md"
     },
     "urn:nir:stato:regio.decreto.legge:1913-12-18;1453": {
       "codice_redazionale": "013U1453",
