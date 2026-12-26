@@ -8,7 +8,7 @@ urn: urn:nir:stato:regio.decreto:1882-04-27;741
 codice_redazionale: 082U0741
 stato_atto: abrogato
 versione_data: 2011-02-10
-entrata_in_vigore: null
+entrata_in_vigore: 1882-06-29
 abrogazione_data: null
 fonte_versione: vigente
 vigente: false

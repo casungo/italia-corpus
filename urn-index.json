@@ -30278,6 +30278,12 @@
         "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2005-11-09;243"
       }
     ],
+    "005G0271": [
+      {
+        "path": "atti/005G0271.md",
+        "urn": "urn:nir:stato:legge:2005-11-28;246"
+      }
+    ],
     "005G0272": [
       {
         "path": "atti/005G0272.md",
@@ -47490,6 +47496,12 @@
         "urn": "urn:nir:stato:legge:2008-06-23;111"
       }
     ],
+    "008G0135": [
+      {
+        "path": "atti/008G0135.md",
+        "urn": "urn:nir:stato:decreto.legge:2008-06-25;112"
+      }
+    ],
     "008G0136": [
       {
         "path": "atti/008G0136.md",
@@ -47836,6 +47848,12 @@
       {
         "path": "atti/008G0210.md",
         "urn": "urn:nir:stato:legge:2008-11-28;186"
+      }
+    ],
+    "008G0211": [
+      {
+        "path": "atti/008G0211.md",
+        "urn": "urn:nir:stato:decreto.legge:2008-11-29;185"
       }
     ],
     "008G0212": [
@@ -62002,6 +62020,12 @@
         "urn": "urn:nir:stato:legge:2010-04-30;77"
       }
     ],
+    "010G0101": [
+      {
+        "path": "atti/010G0101.md",
+        "urn": "urn:nir:stato:decreto.legge:2010-05-31;78"
+      }
+    ],
     "010G0103": [
       {
         "path": "atti/010G0103.md",
@@ -69722,6 +69746,12 @@
       {
         "path": "atti/011G0246.md",
         "urn": "urn:nir:stato:legge:2011-11-15;205"
+      }
+    ],
+    "011G0247": [
+      {
+        "path": "atti/011G0247.md",
+        "urn": "urn:nir:stato:decreto.legge:2011-12-06;201"
       }
     ],
     "011G0248": [
@@ -79364,6 +79394,12 @@
       {
         "path": "atti/012G0116.md",
         "urn": "urn:nir:stato:legge:2012-07-06;94"
+      }
+    ],
+    "012G0117": [
+      {
+        "path": "atti/012G0117.md",
+        "urn": "urn:nir:stato:decreto.legge:2012-07-06;95"
       }
     ],
     "012G0118": [
@@ -1358152,6 +1358188,10 @@
       "codice_redazionale": "008G0133",
       "path": "atti/008G0133.md"
     },
+    "urn:nir:stato:decreto.legge:2008-06-25;112": {
+      "codice_redazionale": "008G0135",
+      "path": "atti/008G0135.md"
+    },
     "urn:nir:stato:decreto.legge:2008-06-30;113": {
       "codice_redazionale": "008G0136",
       "path": "atti/008G0136.md"
@@ -1358167,6 +1358207,10 @@
     "urn:nir:stato:decreto.legge:2008-10-13;157": {
       "codice_redazionale": "008G0180",
       "path": "atti/008G0180.md"
+    },
+    "urn:nir:stato:decreto.legge:2008-11-29;185": {
+      "codice_redazionale": "008G0211",
+      "path": "atti/008G0211.md"
     },
     "urn:nir:stato:decreto.legge:2008-12-30;207": {
       "codice_redazionale": "008G0232",
@@ -1358200,6 +1358244,10 @@
       "codice_redazionale": "010G0086",
       "path": "atti/010G0086.md"
     },
+    "urn:nir:stato:decreto.legge:2010-05-31;78": {
+      "codice_redazionale": "010G0101",
+      "path": "atti/010G0101.md"
+    },
     "urn:nir:stato:decreto.legge:2010-06-23;94": {
       "codice_redazionale": "010G0117",
       "path": "atti/010G0117.md"
@@ -1358216,6 +1358264,10 @@
       "codice_redazionale": "011G0144",
       "path": "atti/011G0144.md"
     },
+    "urn:nir:stato:decreto.legge:2011-12-06;201": {
+      "codice_redazionale": "011G0247",
+      "path": "atti/011G0247.md"
+    },
     "urn:nir:stato:decreto.legge:2011-12-29;216": {
       "codice_redazionale": "011G0260",
       "path": "atti/011G0260.md"
@@ -1358227,6 +1358279,10 @@
     "urn:nir:stato:decreto.legge:2012-06-28;89": {
       "codice_redazionale": "012G0113",
       "path": "atti/012G0113.md"
+    },
+    "urn:nir:stato:decreto.legge:2012-07-06;95": {
+      "codice_redazionale": "012G0117",
+      "path": "atti/012G0117.md"
     },
     "urn:nir:stato:decreto.legge:2012-10-29;185": {
       "codice_redazionale": "012G0207",
@@ -1494399,6 +1494455,10 @@
     "urn:nir:stato:legge:2005-11-11;231": {
       "codice_redazionale": "005G0258",
       "path": "atti/005G0258.md"
+    },
+    "urn:nir:stato:legge:2005-11-28;246": {
+      "codice_redazionale": "005G0271",
+      "path": "atti/005G0271.md"
     },
     "urn:nir:stato:legge:2005-11-30;244": {
       "codice_redazionale": "005G0269",

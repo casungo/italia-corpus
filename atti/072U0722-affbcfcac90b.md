@@ -22,8 +22,9 @@ acquisito_il: null
 
 N.
 
-Decreto del Presidente della Repubblica 29 agosto 1972, col quale, sulla proposta del Ministro per l'interno, viene trasformato il fine ed approvato il nuovo statuto dell'istituto "Fides", con sede in Roma.
+<a id="art-1-com722" data-akn-num="722."></a>
+722. Decreto del Presidente della Repubblica 29 agosto 1972, col quale, sulla proposta del Ministro per l'interno, viene trasformato il fine ed approvato il nuovo statuto dell'istituto "Fides", con sede in Roma.
 
 Visto, il Guardasigilli: GONELLA
- Registrato alla Corte dei conti, addi' 24 novembre 1972
- Atti del Governo, registro n. 253, foglio n. 72. - CARUSO
+Registrato alla Corte dei conti, addi' 24 novembre 1972
+Atti del Governo, registro n. 253, foglio n. 72. - CARUSO

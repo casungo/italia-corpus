@@ -3,11 +3,17 @@
   "name": "Fonti supplementari Normattiva",
   "urns": [
     "urn:nir:stato:costituzione",
+    "urn:nir:stato:decreto.legge:2008-06-25;112",
+    "urn:nir:stato:decreto.legge:2008-11-29;185",
+    "urn:nir:stato:decreto.legge:2010-05-31;78",
+    "urn:nir:stato:decreto.legge:2011-12-06;201",
+    "urn:nir:stato:decreto.legge:2012-07-06;95",
     "urn:nir:stato:legge:1931-06-15;889",
     "urn:nir:stato:legge:1962-12-06;1643",
     "urn:nir:stato:legge:1981-11-24;689",
     "urn:nir:stato:legge:1988-08-23;400",
     "urn:nir:stato:legge:1990-08-07;241",
+    "urn:nir:stato:legge:2005-11-28;246",
     "urn:nir:stato:legge:2009-12-31;196",
     "urn:nir:stato:regio.decreto.legge:1935-06-20;1071"
   ]

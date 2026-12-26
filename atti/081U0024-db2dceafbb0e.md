@@ -8,7 +8,7 @@ urn: urn:nir:stato:regio.decreto:1881-02-03;24
 codice_redazionale: 081U0024
 stato_atto: abrogato
 versione_data: 2011-02-10
-entrata_in_vigore: null
+entrata_in_vigore: 1881-02-22
 abrogazione_data: null
 fonte_versione: vigente
 vigente: false

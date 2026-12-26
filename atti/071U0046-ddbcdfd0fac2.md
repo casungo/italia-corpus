@@ -22,8 +22,9 @@ acquisito_il: null
 
 N.
 
-Decreto del Presidente della Repubblica 1 febbraio 1971, col quale, sulla proposta del Ministro per l'interno, viene riconosciuta la personalita' giuridica della casa religiosa "Collegio delle dame orsoline" ed anche "Collegio di S. Orsola", con sede in Piacenza.
+<a id="art-1-com46" data-akn-num="46."></a>
+46. Decreto del Presidente della Repubblica 1 febbraio 1971, col quale, sulla proposta del Ministro per l'interno, viene riconosciuta la personalita' giuridica della casa religiosa "Collegio delle dame orsoline" ed anche "Collegio di S. Orsola", con sede in Piacenza.
 
 Visto, il Guardasigilli: REALE
- Registrato alla Corte dei conti, addi' 9 marzo 1971
- Atti del Governo, registro n. 241, foglio n. 14. - CARUSO
+Registrato alla Corte dei conti, addi' 9 marzo 1971
+Atti del Governo, registro n. 241, foglio n. 14. - CARUSO

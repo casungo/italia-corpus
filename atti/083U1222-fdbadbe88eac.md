@@ -45,24 +45,24 @@ Decreta: Lo statuto dell'Universita' di Torino, approvato e modificato con i dec
 ## Art. 1.
 
 Art. 78 - il primo comma dell'art. 78, relativo al corso di laurea in fisica, e' soppresso e sostituito dal seguente nuovo comma:
- Art. 78. - Sono insegnamenti fondamentali obbligatori a tutti gli indirizzi, per quel che riguarda il primo biennio, i seguenti:
- 1) fisica generale I;
- 2) analisi matematica I;
- 3) geometria I;
- 4) esperimentazioni fisica I;
- 5) fisica generale II;
- 6) analisi matematica II;
- 7) meccanica razionale;
- 8) chimica con esercitazioni di laboratorio (per fisici);
- 9) esperimentazioni fisica II.
- E' soppresso, inoltre, l'ultimo comma dello stesso art. 78 e sostituito dal seguente nuovo comma:
- "I corsi 4, 8, 9 comprendono esercitazioni sperimentali che gli studenti eseguiranno in laboratorio e comportano un esame finale".
+Art. 78. - Sono insegnamenti fondamentali obbligatori a tutti gli indirizzi, per quel che riguarda il primo biennio, i seguenti:
+1) fisica generale I;
+2) analisi matematica I;
+3) geometria I;
+4) esperimentazioni fisica I;
+5) fisica generale II;
+6) analisi matematica II;
+7) meccanica razionale;
+8) chimica con esercitazioni di laboratorio (per fisici);
+9) esperimentazioni fisica II.
+E' soppresso, inoltre, l'ultimo comma dello stesso art. 78 e sostituito dal seguente nuovo comma:
+"I corsi 4, 8, 9 comprendono esercitazioni sperimentali che gli studenti eseguiranno in laboratorio e comportano un esame finale".
 
 <a id="art-2" data-akn-name="article"></a>
 ## Art. 2.
 
 Art. 80 - il primo comma dell'art. 80 relativo al numero degli esami da sostenere per il corso di laurea in fisica e' soppresso e sostituito dal seguente nuovo comma:
- "Per essere ammesso all'esame di laurea lo studente deve aver seguito i corsi e superato gli esami dei diciotto insegnamenti di cui agli articoli precedenti".
+"Per essere ammesso all'esame di laurea lo studente deve aver seguito i corsi e superato gli esami dei diciotto insegnamenti di cui agli articoli precedenti".
 
 Il presente decreto, munito del sigillo dello Stato, sara' inserto nella Raccolta ufficiale delle leggi e dei decreti della Repubblica italiana. E' fatto obbligo a chiunque spetti di osservarlo e di farlo osservare.
 

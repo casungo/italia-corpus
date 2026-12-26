@@ -8,7 +8,7 @@ urn: urn:nir:stato:regio.decreto:1862-04-06;555
 codice_redazionale: 062U0555
 stato_atto: abrogato
 versione_data: 2011-02-10
-entrata_in_vigore: null
+entrata_in_vigore: 1862-05-16
 abrogazione_data: null
 fonte_versione: vigente
 vigente: false
