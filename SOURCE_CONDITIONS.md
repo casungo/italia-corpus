@@ -1,7 +1,7 @@
 # Fonti e condizioni dei dati / Data sources and conditions
 
-Italia Corpus è una rielaborazione informativa non ufficiale di testi acquisiti da Normattiva
-e dalla Gazzetta Ufficiale. La data dello snapshot non garantisce che ogni testo sia aggiornato
+Italia Corpus è una rielaborazione informativa non ufficiale di testi acquisiti da Normattiva,
+dalla Gazzetta Ufficiale e da EUR-Lex (Unione europea, CELLAR). La data dello snapshot non garantisce che ogni testo sia aggiornato
 a quella data. Consultare il manifest, la provenienza e gli eventuali documenti conservati.
 
 Normattiva e Gazzetta Ufficiale consentono la riproduzione dei testi elettronici richiedendo
@@ -11,6 +11,7 @@ prevale in caso di discordanza. Conservare queste indicazioni nelle redistribuzi
 
 - Normattiva: https://www.normattiva.it/staticPage/legal
 - Gazzetta Ufficiale: https://www.gazzettaufficiale.it/
+- EUR-Lex, Unione europea: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
 
 Il codice del progetto è distribuito con licenza MIT, conservando le attribuzioni originarie.
 La licenza del codice non sostituisce le condizioni dei testi sorgenti. Anche gli embedding
