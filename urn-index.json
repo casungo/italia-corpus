@@ -1124486,6 +1124486,12 @@
         "urn": "urn:nir:stato:decreto.legge:2022-01-21;2"
       }
     ],
+    "22G00008": [
+      {
+        "path": "atti/22G00008.md",
+        "urn": "urn:nir:stato:decreto.legge:2022-01-27;4"
+      }
+    ],
     "22G00009": [
       {
         "path": "atti/22G00009.md",
@@ -1124624,6 +1124630,12 @@
         "urn": "urn:nir:stato:legge:2022-03-09;23"
       }
     ],
+    "22G00032": [
+      {
+        "path": "atti/22G00032.md",
+        "urn": "urn:nir:stato:decreto.legge:2022-03-21;21"
+      }
+    ],
     "22G00033": [
       {
         "path": "atti/22G00033.md",
@@ -1124718,6 +1124730,12 @@
       {
         "path": "atti/22G00048.md",
         "urn": "urn:nir:stato:legge:2022-04-27;34"
+      }
+    ],
+    "22G00049": [
+      {
+        "path": "atti/22G00049.md",
+        "urn": "urn:nir:stato:decreto.legge:2022-04-30;36"
       }
     ],
     "22G00050": [
@@ -1125342,6 +1125360,12 @@
       {
         "path": "atti/22G00153.md",
         "urn": "urn:nir:ministero.economia.e.finanze:decreto:2022-08-01;145"
+      }
+    ],
+    "22G00154": [
+      {
+        "path": "atti/22G00154.md",
+        "urn": "urn:nir:stato:decreto.legge:2022-09-23;144"
       }
     ],
     "22G00155": [
@@ -1126026,6 +1126050,12 @@
       {
         "path": "atti/23G00053.md",
         "urn": "urn:nir:stato:legge:2023-04-21;41"
+      }
+    ],
+    "23G00054": [
+      {
+        "path": "atti/23G00054.md",
+        "urn": "urn:nir:stato:decreto.legge:2023-04-22;44"
       }
     ],
     "23G00055": [
@@ -1127522,6 +1127552,12 @@
         "urn": "urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:2024-03-15;57"
       }
     ],
+    "24G00077": [
+      {
+        "path": "atti/24G00077.md",
+        "urn": "urn:nir:stato:decreto.legge:2024-05-07;60"
+      }
+    ],
     "24G00078": [
       {
         "path": "atti/24G00078.md",
@@ -1127586,6 +1127622,12 @@
       {
         "path": "atti/24G00088.md",
         "urn": "urn:nir:stato:decreto.legge:2024-05-29;69"
+      }
+    ],
+    "24G00089": [
+      {
+        "path": "atti/24G00089.md",
+        "urn": "urn:nir:stato:decreto.legge:2024-05-31;71"
       }
     ],
     "24G00090": [
@@ -1127712,6 +1127754,12 @@
       {
         "path": "atti/24G00110.md",
         "urn": "urn:nir:ministero.infrastrutture.e.trasporti:decreto:2024-05-14;94"
+      }
+    ],
+    "24G00111": [
+      {
+        "path": "atti/24G00111.md",
+        "urn": "urn:nir:stato:decreto.legge:2024-07-04;92"
       }
     ],
     "24G00112": [
@@ -1128078,6 +1128126,12 @@
       {
         "path": "atti/24G00173.md",
         "urn": "urn:nir:stato:legge:2024-09-30;157"
+      }
+    ],
+    "24G00174": [
+      {
+        "path": "atti/24G00174.md",
+        "urn": "urn:nir:stato:decreto.legge:2024-10-17;153"
       }
     ],
     "24G00175": [
@@ -1131246,10 +1131300,22 @@
         "urn": "urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:2026-11-13;237"
       }
     ],
+    "26G00255": [
+      {
+        "path": "atti/26G00255.md",
+        "urn": "urn:nir:stato:legge:2026-12-29;239"
+      }
+    ],
     "26G00258": [
       {
         "path": "atti/26G00258.md",
         "urn": "urn:nir:stato:legge:2026-12-28;236"
+      }
+    ],
+    "26G00259": [
+      {
+        "path": "atti/26G00259.md",
+        "urn": "urn:nir:stato:legge:2026-12-28;238"
       }
     ],
     "44UU0026": [
@@ -1448494,6 +1448560,10 @@
       "codice_redazionale": "22G00007",
       "path": "atti/22G00007.md"
     },
+    "urn:nir:stato:decreto.legge:2022-01-27;4": {
+      "codice_redazionale": "22G00008",
+      "path": "atti/22G00008.md"
+    },
     "urn:nir:stato:decreto.legge:2022-02-04;5": {
       "codice_redazionale": "22G00014",
       "path": "atti/22G00014.md"
@@ -1448518,9 +1448588,17 @@
       "codice_redazionale": "22G00026",
       "path": "atti/22G00026.md"
     },
+    "urn:nir:stato:decreto.legge:2022-03-21;21": {
+      "codice_redazionale": "22G00032",
+      "path": "atti/22G00032.md"
+    },
     "urn:nir:stato:decreto.legge:2022-03-24;24": {
       "codice_redazionale": "22G00034",
       "path": "atti/22G00034.md"
+    },
+    "urn:nir:stato:decreto.legge:2022-04-30;36": {
+      "codice_redazionale": "22G00049",
+      "path": "atti/22G00049.md"
     },
     "urn:nir:stato:decreto.legge:2022-05-02;38": {
       "codice_redazionale": "22G00052",
@@ -1448553,6 +1448631,10 @@
     "urn:nir:stato:decreto.legge:2022-08-09;115": {
       "codice_redazionale": "22G00128",
       "path": "atti/22G00128.md"
+    },
+    "urn:nir:stato:decreto.legge:2022-09-23;144": {
+      "codice_redazionale": "22G00154",
+      "path": "atti/22G00154.md"
     },
     "urn:nir:stato:decreto.legge:2022-10-20;153": {
       "codice_redazionale": "22G00170",
@@ -1448649,6 +1448731,10 @@
     "urn:nir:stato:decreto.legge:2023-04-14;39": {
       "codice_redazionale": "23G00047",
       "path": "atti/23G00047.md"
+    },
+    "urn:nir:stato:decreto.legge:2023-04-22;44": {
+      "codice_redazionale": "23G00054",
+      "path": "atti/23G00054.md"
     },
     "urn:nir:stato:decreto.legge:2023-05-04;48": {
       "codice_redazionale": "23G00057",
@@ -1448782,6 +1448868,10 @@
       "codice_redazionale": "24G00059",
       "path": "atti/24G00059.md"
     },
+    "urn:nir:stato:decreto.legge:2024-05-07;60": {
+      "codice_redazionale": "24G00077",
+      "path": "atti/24G00077.md"
+    },
     "urn:nir:stato:decreto.legge:2024-05-09;61": {
       "codice_redazionale": "24G00078",
       "path": "atti/24G00078.md"
@@ -1448793,6 +1448883,10 @@
     "urn:nir:stato:decreto.legge:2024-05-29;69": {
       "codice_redazionale": "24G00088",
       "path": "atti/24G00088.md"
+    },
+    "urn:nir:stato:decreto.legge:2024-05-31;71": {
+      "codice_redazionale": "24G00089",
+      "path": "atti/24G00089.md"
     },
     "urn:nir:stato:decreto.legge:2024-06-07;73": {
       "codice_redazionale": "24G00093",
@@ -1448814,6 +1448908,10 @@
       "codice_redazionale": "24G00109",
       "path": "atti/24G00109.md"
     },
+    "urn:nir:stato:decreto.legge:2024-07-04;92": {
+      "codice_redazionale": "24G00111",
+      "path": "atti/24G00111.md"
+    },
     "urn:nir:stato:decreto.legge:2024-08-09;113": {
       "codice_redazionale": "24G00136",
       "path": "atti/24G00136.md"
@@ -1448829,6 +1448927,10 @@
     "urn:nir:stato:decreto.legge:2024-10-11;145": {
       "codice_redazionale": "24G00171",
       "path": "atti/24G00171.md"
+    },
+    "urn:nir:stato:decreto.legge:2024-10-17;153": {
+      "codice_redazionale": "24G00174",
+      "path": "atti/24G00174.md"
     },
     "urn:nir:stato:decreto.legge:2024-10-19;155": {
       "codice_redazionale": "24G00175",
@@ -1633205,6 +1633307,14 @@
     "urn:nir:stato:legge:2026-12-28;236": {
       "codice_redazionale": "26G00258",
       "path": "atti/26G00258.md"
+    },
+    "urn:nir:stato:legge:2026-12-28;238": {
+      "codice_redazionale": "26G00259",
+      "path": "atti/26G00259.md"
+    },
+    "urn:nir:stato:legge:2026-12-29;239": {
+      "codice_redazionale": "26G00255",
+      "path": "atti/26G00255.md"
     },
     "urn:nir:stato:regio.decreto.legge:1913-12-18;1453": {
       "codice_redazionale": "013U1453",

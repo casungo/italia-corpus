@@ -44,7 +44,11 @@ prevale in caso di discordanza. Conservare queste indicazioni nelle redistribuzi
   Regione Puglia (https://bussolanormativa.consiglio.puglia.it/; CSV metadati CC BY 4.0),
   Regione Campania (https://www.regione.campania.it/normativa/),
   Regione Abruzzo (http://www2.consiglio.regione.abruzzo.it/affassweb/),
-  Regione Basilicata (https://atticonsiglio.consiglio.basilicata.it/)
+  Regione Basilicata (https://atticonsiglio.consiglio.basilicata.it/),
+  P.A. Bolzano e Regione Trentino-Alto Adige/Südtirol (https://welex.provinz.bz.it/;
+  testi a fini informativi ai sensi dell'art. 29, comma 1, L.P. 17/1993),
+  Regione Lombardia (https://dati.lombardia.it/api/views/abjw-hhay.json; solo metadati CC0 1.0),
+  Regione Marche (https://dati.regione.marche.it/dataset/leggiregionali; solo metadati CC BY 4.0)
   (riproduzione libera con attribuzione a uso informativo, art. 5 L. 633/1941, salvo diversa indicazione della fonte)
 - Prassi amministrativa e Autorità indipendenti:
   AGCM (https://dati.agcm.it/, https://www.agcm.it/rss/atom-feed, CC BY 4.0),
